@@ -1,0 +1,69 @@
+/* FIFA 2026 World Cup Wiki Color System */
+
+/* -------------------------------------------------------------
+   Stadiums & Venues: GREEN (#2ea043 / #3fb950)
+   ------------------------------------------------------------- */
+a.internal-link[data-href*="venues"],
+a.internal-link[data-href*="stadium"],
+a.internal-link[data-href*="azteca"],
+a.internal-link[data-href*="field"],
+a.internal-link[data-href*="place"],
+a.internal-link[href*="venues"],
+a.internal-link[href*="stadium"],
+.stadium-text,
+.venue-color {
+    color: #3fb950 !important;
+    font-weight: 600;
+}
+
+/* -------------------------------------------------------------
+   Teams & National Squads: BLUE (#388bfd / #58a6ff)
+   ------------------------------------------------------------- */
+a.internal-link[data-href*="teams"],
+a.internal-link[href*="teams"],
+.team-text,
+.team-color {
+    color: #58a6ff !important;
+    font-weight: 600;
+}
+
+/* -------------------------------------------------------------
+   Groups: RED (#f85149 / #ff7b72)
+   ------------------------------------------------------------- */
+a.internal-link[data-href*="groups"],
+a.internal-link[data-href*="group-"],
+a.internal-link[href*="groups"],
+a.internal-link[href*="group-"],
+.group-text,
+.group-color {
+    color: #ff7b72 !important;
+    font-weight: 600;
+}
+
+/* Badge Utility Styles */
+.badge-stadium {
+    background-color: rgba(63, 185, 80, 0.15);
+    color: #3fb950 !important;
+    border: 1px solid rgba(63, 185, 80, 0.4);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.badge-team {
+    background-color: rgba(88, 166, 255, 0.15);
+    color: #58a6ff !important;
+    border: 1px solid rgba(88, 166, 255, 0.4);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.badge-group {
+    background-color: rgba(255, 123, 114, 0.15);
+    color: #ff7b72 !important;
+    border: 1px solid rgba(255, 123, 114, 0.4);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+}
